@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Christmas gift for you 🎁</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="sky"></canvas>
+
+  <main>
+    <div class="stage">
+      <svg class="tree" viewBox="0 0 300 400" aria-hidden="true">
+        <rect x="130" y="340" width="40" height="45" fill="#6b4226"/>
+        <polygon points="150,170 40,345 260,345" fill="#17603c"/>
+        <polygon points="150,100 65,250 235,250" fill="#1f7a4d"/>
+        <polygon points="150,50 90,160 210,160" fill="#2a9460"/>
+        <polygon class="star" points="150,20 157,40 178,40 161,53 168,73 150,61 132,73 139,53 122,40 143,40" fill="#ffd36b"/>
+        <g id="lights"></g>
+      </svg>
+
+      <button class="gift" id="gift" aria-label="Open your gift">
+        <span class="lid"></span>
+        <span class="box"></span>
+      </button>
+      <p class="hint">Tap your gift</p>
+    </div>
+
+    <section class="message" aria-live="polite">
+      <h1>Merry Christmas, <span id="name"></span>!</h1>
+      <p id="text"></p>
+    </section>
+  </main>
+
+  <script src="js/messages.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
